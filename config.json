@@ -1,0 +1,53 @@
+{
+  "api": {
+    "baseUrl": "https://api.backpack.exchange",
+    "wsUrl": "wss://ws.backpack.exchange",
+    "apiKeyBase64": "ВАШ КЛЮЧ",
+    "privateKeyBase64": "ВАШ СЕКРЕТ КЛЮЧ",
+    "windowMs": 5000
+  },
+  "bot": {
+    "symbol": "SUI_USDC",
+    "marketType": "SPOT",
+    "interval": "15m",
+    "midSource": "KLINE",
+    "repaintMid": "HL2",
+
+    "atrLen": 24,
+    "kATR": 0.45,
+    "minFullBps": 50.0,
+    "maxFullBps": 400.0,
+
+    "baseOrderPct": 10.0,
+    "invBudgetPct": 50.0,
+    "slipGuardATR": 3.0,
+    "minVol": 0,
+    "longBiasOnly": false,
+
+    "skewDamp": 0.3,
+    "sizeAmp": 1.5,
+
+    "useBullBias": true,
+    "bullBiasBps": 25.0,
+
+    "requoteBps": 10.0,
+
+    "enableOCO": false,
+
+    "postOnly": true,
+    "selfTradePrevention": "RejectTaker",
+
+    "spotMargin": false,
+    "autoBorrow": false,
+    "autoBorrowRepay": false,
+    "autoLend": false,
+    "autoLendRedeem": false,
+
+    "autoConvertQuotePct": 0.0,
+    "minNotional": 10.0
+  },
+  "logging": {
+    "level": "INFO",
+    "dir": "logs"
+  }
+}
